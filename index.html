@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Calculadora Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="calculadora">
+
+<input type="text" id="pantalla" disabled>
+
+<div class="botones">
+
+<!-- FILA 1 -->
+<button onclick="porcentaje()">%</button>
+<button onclick="modulo()">MOD</button>
+<button onclick="raiz()">√</button>
+<button onclick="cuadrado()">x²</button>
+<button onclick="cubo()">x³</button>
+
+<!-- FILA 2 -->
+<button onclick="agregar('7')">7</button>
+<button onclick="agregar('8')">8</button>
+<button onclick="agregar('9')">9</button>
+<button class="operador" onclick="agregar('/')">÷</button>
+<button onclick="borrar()">←</button>
+
+<!-- FILA 3 -->
+<button onclick="agregar('4')">4</button>
+<button onclick="agregar('5')">5</button>
+<button onclick="agregar('6')">6</button>
+<button class="operador" onclick="agregar('*')">×</button>
+<button class="limpiar" onclick="limpiar()">C</button>
+
+<!-- FILA 4 -->
+<button onclick="agregar('1')">1</button>
+<button onclick="agregar('2')">2</button>
+<button onclick="agregar('3')">3</button>
+<button class="operador" onclick="agregar('-')">−</button>
+<button class="igual" onclick="calcular()">=</button>
+
+<!-- FILA 5 -->
+<button onclick="agregar('0')">0</button>
+<button onclick="agregar('.')">.</button>
+<button class="operador" onclick="agregar('+')">+</button>
+<button disabled></button>
+<button disabled></button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
